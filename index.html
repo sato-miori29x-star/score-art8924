@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>解析</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      text-align: center;
+      font-family: sans-serif;
+      margin-top: 20%;
+    }
+
+    #frame {
+      width: 200px;
+      height: 200px;
+      border: 2px solid white;
+      margin: 0 auto 30px auto;
+      display: none;
+    }
+
+    #text {
+      font-size: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="frame"></div>
+<div id="text">解析中...</div>
+
+<script>
+  let text = document.getElementById("text");
+  let frame = document.getElementById("frame");
+
+  setTimeout(() => {
+    frame.style.display = "block";
+    let score = Math.floor(Math.random() * 101);
+    text.innerHTML = "あなたの数値は " + score + " 点です";
+  }, 2000);
+
+  setTimeout(() => {
+    text.innerHTML = "あなたは数字では定義できません";
+  }, 5000);
+</script>
+
+</body>
+</html>
